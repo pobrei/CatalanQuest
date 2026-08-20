@@ -1,0 +1,37 @@
+import { VocabEntry } from '../../types/lexicon';
+
+export const vocabB1B2: VocabEntry[] = [
+  // ==========================================
+  // B1: CONNECTORS & TRANSITIONS
+  // ==========================================
+  { id: 'v_b1_001', catalan: 'tanmateix', english: 'nevertheless / however', cefr: 'B1', category: 'grammar_connectors', ipa: '[tam.məˈteʃ]', exampleSentence: 'Estava cansat; tanmateix, va continuar treballant.', exampleEnglish: 'He was tired; nevertheless, he kept working.' },
+  { id: 'v_b1_002', catalan: 'malgrat que', english: 'despite / although', cefr: 'B1', category: 'grammar_connectors', ipa: '[məlˈɣɾat kə]', exampleSentence: 'Vam sortir malgrat que plovia molt.', exampleEnglish: 'We went out although it was raining hard.' },
+  { id: 'v_b1_003', catalan: 'tot i que', english: 'even though / although', cefr: 'B1', category: 'grammar_connectors', ipa: '[ˈtot i kə]', exampleSentence: 'Tot i que és tard, acabarem el projecte.', exampleEnglish: 'Even though it is late, we will finish the project.' },
+  { id: 'v_b1_004', catalan: 'per tant', english: 'therefore / hence', cefr: 'B1', category: 'grammar_connectors', ipa: '[pəɾ ˈtan]', exampleSentence: 'No tenim pressa, per tant podem caminar.', exampleEnglish: 'We are not in a hurry, therefore we can walk.' },
+  { id: 'v_b1_005', catalan: 'a més a més', english: 'moreover / furthermore', cefr: 'B1', category: 'grammar_connectors', ipa: '[ə ˈmez ə ˈmes]', exampleSentence: 'És intel·ligent i, a més a més, és treballador.', exampleEnglish: 'He is intelligent and, moreover, he is hardworking.' },
+  { id: 'v_b1_006', catalan: 'mentre que', english: 'while / whereas', cefr: 'B1', category: 'grammar_connectors', ipa: '[ˈmɛn.tɾə kə]', exampleSentence: 'Jo estudio mentre que ell cuina.', exampleEnglish: 'I study while he cooks.' },
+
+  // ==========================================
+  // B1/B2: FALSE FRIENDS (FALSOS AMICS)
+  // ==========================================
+  { id: 'v_b1_ff01', catalan: 'constipat', english: 'having a cold (NOT constipated)', cefr: 'B1', category: 'false_friends', gender: 'm', plural: 'constipats', ipa: '[kuns.tiˈpat]', falseFriendWarning: '"Constipat" means having a respiratory cold/flu. In Catalan, digestive constipation is "restret".', exampleSentence: 'Estic constipat i em fa mal el coll.', exampleEnglish: 'I have a cold and my throat hurts.' },
+  { id: 'v_b1_ff02', catalan: 'guardar', english: 'to save / to put away (NOT to look at)', cefr: 'B1', category: 'false_friends', ipa: '[gwəɾˈða]', falseFriendWarning: 'In Catalan, "to look at" is "mirar". "Guardar" means to keep, store, or save.', exampleSentence: 'Guarda els fitxers a la carpeta.', exampleEnglish: 'Save the files in the folder.' },
+  { id: 'v_b1_ff03', catalan: 'atendre', english: 'to serve / assist / pay attention (NOT to attend)', cefr: 'B2', category: 'false_friends', ipa: '[əˈtɛn.dɾə]', falseFriendWarning: 'To attend an event is "assistir a". "Atendre" means to serve a client or listen attentively.', exampleSentence: 'El metge va atendre els pacients amb rapidesa.', exampleEnglish: 'The doctor attended to the patients quickly.' },
+  { id: 'v_b1_ff04', catalan: 'avís', english: 'warning / notice (NOT advice)', cefr: 'B1', category: 'false_friends', gender: 'm', plural: 'avisos', ipa: '[əˈβis]', falseFriendWarning: '"Avís" is a warning or public notice. "Advice" in Catalan is "consell".', exampleSentence: 'Hi ha un avís de ventades fortes.', exampleEnglish: 'There is a strong winds warning.' },
+  { id: 'v_b1_ff05', catalan: 'embarassada', english: 'pregnant (NOT embarrassed)', cefr: 'B1', category: 'false_friends', gender: 'f', plural: 'embarassades', ipa: '[əm.bə.ɾəˈsa.ðə]', falseFriendWarning: 'Means expecting a baby. "Embarrassed" in Catalan is "avergonyit / avergonyida".', exampleSentence: 'La meva germana està embarassada de cinc mesos.', exampleEnglish: 'My sister is five months pregnant.' },
+  { id: 'v_b1_ff06', catalan: 'discutir', english: 'to argue / dispute (NOT just discuss)', cefr: 'B2', category: 'false_friends', ipa: '[dis.kuˈti]', falseFriendWarning: '"Discutir" implies a verbal dispute or quarrel. To peacefully discuss is "parlar de" or "debatre".', exampleSentence: 'No vull discutir sobre política a taula.', exampleEnglish: 'I don\'t want to argue about politics at the table.' },
+
+  // ==========================================
+  // B2: ACADEMIC, WORKPLACE & SOCIETY
+  // ==========================================
+  { id: 'v_b2_001', catalan: 'el desenvolupament', english: 'development', cefr: 'B2', category: 'work_study', gender: 'm', plural: 'desenvolupaments', ipa: '[əl də.zəm.bu.lu.pəˈmen]', exampleSentence: 'El desenvolupament sostenible és prioritari.', exampleEnglish: 'Sustainable development is a priority.' },
+  { id: 'v_b2_002', catalan: 'la investigació', english: 'research / investigation', cefr: 'B2', category: 'work_study', gender: 'f', plural: 'investigacions', ipa: '[lə im.bəs.ti.ɣə.siˈo]', exampleSentence: 'La universitat lidera la investigació mèdica.', exampleEnglish: 'The university leads medical research.' },
+  { id: 'v_b2_003', catalan: 'la convocatòria', english: 'call / announcement / session', cefr: 'B2', category: 'work_study', gender: 'f', plural: 'convocatòries', ipa: '[lə kum.bu.kəˈtɔ.ɾi.ə]', exampleSentence: 'S\'ha obert la convocatòria de beques.', exampleEnglish: 'The scholarship call has opened.' },
+  { id: 'v_b2_004', catalan: 'l\'assoliment', english: 'achievement / accomplishment', cefr: 'B2', category: 'work_study', gender: 'm', plural: 'assoliments', ipa: '[lə.su.ʎiˈmen]', exampleSentence: 'L\'assoliment dels objectius requereix esforç.', exampleEnglish: 'Achieving the goals requires effort.' },
+  { id: 'v_b2_005', catalan: 'el medi ambient', english: 'environment', cefr: 'B2', category: 'nature_animals', gender: 'm', ipa: '[əl ˈmɛ.ði əm.biˈen]', exampleSentence: 'Hem de protegir el medi ambient.', exampleEnglish: 'We must protect the environment.' },
+  { id: 'v_b2_006', catalan: 'la conscienciació', english: 'awareness', cefr: 'B2', category: 'society_culture', gender: 'f', plural: 'conscienciacions', ipa: '[lə kun.si.ən.si.ə.siˈo]', exampleSentence: 'Cal fer campanyes de conscienciació ciutadana.', exampleEnglish: 'Citizen awareness campaigns are necessary.' },
+  { id: 'v_b2_007', catalan: 'l\'eficiència', english: 'efficiency', cefr: 'B2', category: 'work_study', gender: 'f', plural: 'eficiències', ipa: '[lə.fi.siˈɛn.si.ə]', exampleSentence: 'L\'eficiència energètica estalvia recursos.', exampleEnglish: 'Energy efficiency saves resources.' },
+  { id: 'v_b2_008', catalan: 'la presa de decisions', english: 'decision-making', cefr: 'B2', category: 'work_study', gender: 'f', ipa: '[lə ˈpɾe.zə ðə ðə.si.ziˈons]', exampleSentence: 'La participació és clau en la presa de decisions.', exampleEnglish: 'Participation is key in decision-making.' },
+  { id: 'v_b2_009', catalan: 'la diversitat lingüística', english: 'linguistic diversity', cefr: 'B2', category: 'society_culture', gender: 'f', ipa: '[lə di.βəɾ.siˈtat liŋˈgwis.ti.kə]', exampleSentence: 'La diversitat lingüística enriqueix la societat.', exampleEnglish: 'Linguistic diversity enriches society.' },
+  { id: 'v_b2_010', catalan: 'el patrimoni cultural', english: 'cultural heritage', cefr: 'B2', category: 'society_culture', gender: 'm', ipa: '[əl pə.tɾiˈmɔ.ni kul.tuˈɾal]', exampleSentence: 'El modernisme forma part del nostre patrimoni cultural.', exampleEnglish: 'Modernism forms part of our cultural heritage.' },
+];
